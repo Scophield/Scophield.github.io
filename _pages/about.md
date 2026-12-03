@@ -26,11 +26,10 @@ Selected public work: [JJAP 2024](https://doi.org/10.35848/1347-4065/ad1895) · 
 
 **More Intelligence. Less Energy.**
 
-As AI's [electricity demand grows](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), saving energy in a single operation is not enough. I study fully analog accelerators to find out whether those savings can carry through an entire neural network without compromising the quality of its decisions.
+As AI's electricity demand grows, saving energy in a single operation is not enough. I study fully analog accelerators to find out whether those savings can carry through an entire neural network without compromising the quality of its decisions.
 
-<figure>
-  <img src="{{ '/images/research-vision-perception.png' | relative_url }}" alt="Concept illustration: under a limited energy budget, an analog accelerator processes a camera image and flags a pedestrian in a crosswalk." width="1752" height="897" style="max-width:100%;height:auto">
-  <figcaption>Concept illustration of energy-efficient perception, not an experimental result.</figcaption>
+<figure style="display:block;position:relative;aspect-ratio:2.72;overflow:hidden;margin:0.55rem 0 0.7rem">
+  <img src="{{ '/images/research-vision-perception.png' | relative_url }}" alt="Concept illustration: under a limited energy budget, an analog accelerator processes a camera image and flags a pedestrian in a crosswalk." width="1752" height="897" style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center 55%;margin:0">
 </figure>
 
 # Current Research
