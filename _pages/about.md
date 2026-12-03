@@ -18,16 +18,18 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 I am at the **Graduate School of Information, Production and Systems, Waseda University**.
-My research focuses on emerging-memory-based neural network accelerators,
-Hardware-Conscious Software Training (HCST), and energy-efficient neuromorphic computing.
+My research focuses on **fully analog neural networks and ReRAM inference**. I study how neural network layers can exchange signals in the analog domain and how hardware-conscious software training (HCST) can improve inference robustness against device and circuit nonidealities.
 
-My published work spans hardware-conscious training for analog DNN inference
-accelerators, STT-MTJ device modeling, and the structural evolution of spiking neural networks.
+Selected public work: [JJAP 2024](https://doi.org/10.35848/1347-4065/ad1895) · [SSDM 2023](https://doi.org/10.7567/SSDM.2023.J-5-03) · [HCST code](https://github.com/Scophield/HCST)
 
-I am particularly interested in:
-- Analog / mixed-signal computing-in-memory (CIM)
-- Hardware-software co-design for AI accelerators
-- High energy-efficiency architectures for edge intelligence
+# Current Research
+
+- **Fully analog neural networks:** ReRAM accelerators, analog neuron circuits, and signal flow across layers.
+- **Robust inference and on-chip learning:** Hardware-aware training, calibration, and adaptation for analog accelerators.
+- **Memory circuits for AI:** Robust and energy-efficient computing-in-memory with ReRAM, SRAM, and MRAM.
+- **Simulation and reproducibility:** Open simulation frameworks, circuit-to-system validation, and reproducible benchmarks for analog AI.
+- **Neuromorphic and event-driven computing:** Event cameras, spiking networks, and robustness in closed-loop systems.
+- **Research surveys:** Analog–digital boundaries, circuit nonidealities, and evaluation methods for analog AI and neuromorphic systems.
 
 # 📝 Publications
 
