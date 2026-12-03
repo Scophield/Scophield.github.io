@@ -26,10 +26,11 @@ Selected public work: [JJAP 2024](https://doi.org/10.35848/1347-4065/ad1895) · 
 
 **More Intelligence. Less Energy.**
 
-My goal is to make increasingly capable AI possible with less energy.
+As AI's [electricity demand grows](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), saving energy in a single operation is not enough. I study fully analog accelerators to find out whether those savings can carry through an entire neural network without compromising the quality of its decisions.
 
 <figure>
-  <img src="{{ '/images/research-vision-energy.png' | relative_url }}" alt="Concept illustration of a finite energy source feeding an expanding network." width="1536" height="1024" style="max-width:100%;height:auto">
+  <img src="{{ '/images/research-vision-perception.png' | relative_url }}" alt="Concept illustration: under a limited energy budget, an analog accelerator processes a camera image and flags a pedestrian in a crosswalk." width="1752" height="897" style="max-width:100%;height:auto">
+  <figcaption>Concept illustration of energy-efficient perception, not an experimental result.</figcaption>
 </figure>
 
 # Current Research
