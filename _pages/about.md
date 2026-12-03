@@ -24,6 +24,8 @@ Selected public work: [JJAP 2024](https://doi.org/10.35848/1347-4065/ad1895) · 
 
 # Research Vision
 
+## Toward Ultra-Energy-Efficient Hardware for Superintelligence
+
 **More Intelligence. Less Energy.**
 
 As AI's electricity demand grows, saving energy in a single operation is not enough. I study fully analog accelerators to find out whether those savings can carry through an entire neural network without compromising the quality of its decisions.
