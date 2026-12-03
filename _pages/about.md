@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 I am at the **Graduate School of Information, Production and Systems, Waseda University**.
-My research focuses on **fully analog neural networks and ReRAM inference**. I study how neural network layers can exchange signals in the analog domain and how hardware-conscious software training (HCST) can improve inference robustness against device and circuit nonidealities.
+My research focuses on **fully analog neural networks and compute-in-memory**. I study how neural network layers can exchange signals in the analog domain and how hardware-conscious software training (HCST) can improve inference robustness against device and circuit nonidealities.
 
 Selected public work: [JJAP 2024](https://doi.org/10.35848/1347-4065/ad1895) · [SSDM 2023](https://doi.org/10.7567/SSDM.2023.J-5-03) · [HCST code](https://github.com/Scophield/HCST)
 
