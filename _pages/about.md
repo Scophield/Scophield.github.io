@@ -22,9 +22,7 @@ My research focuses on **fully analog neural networks and compute-in-memory**. I
 
 Selected public work: [JJAP 2024](https://doi.org/10.35848/1347-4065/ad1895) · [SSDM 2023](https://doi.org/10.7567/SSDM.2023.J-5-03) · [HCST code](https://github.com/Scophield/HCST)
 
-# Research Vision
-
-## Toward Ultra-Energy-Efficient Hardware for Superintelligence
+<h1 id="research-vision">Research Vision: Toward Ultra-Energy-Efficient Hardware for Superintelligence</h1>
 
 **More Intelligence. Less Energy.**
 
