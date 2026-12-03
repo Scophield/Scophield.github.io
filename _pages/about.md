@@ -33,14 +33,26 @@ As AI's electricity demand grows, saving energy in a single operation is not eno
   <img src="{{ '/images/research-vision-perception.png' | relative_url }}" alt="Concept illustration: under a limited energy budget, an analog accelerator processes a camera image and flags a pedestrian in a crosswalk." width="1752" height="897" style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center 55%;margin:0">
 </figure>
 
-# Current Research
+# Current Research and Projects
 
-- **Fully analog neural networks:** ReRAM accelerators, analog neuron circuits, and signal flow across layers.
-- **Robust inference and on-chip learning:** Hardware-aware training, calibration, and adaptation for analog accelerators.
-- **Memory circuits for AI:** Robust and energy-efficient computing-in-memory with ReRAM, SRAM, and MRAM.
-- **Simulation and reproducibility:** Open simulation frameworks, circuit-to-system validation, and reproducible benchmarks for analog AI.
-- **Neuromorphic and event-driven computing:** Event cameras, spiking networks, and robustness in closed-loop systems.
-- **Research surveys:** Analog–digital boundaries, circuit nonidealities, and evaluation methods for analog AI and neuromorphic systems.
+**Analog AI hardware**
+- **Fully analog neural accelerators:** ReRAM crossbars, analog neuron circuits and layer-to-layer signal interfaces for DNNs, CNNs, and larger network blocks.
+- **Analog nonlinear circuits:** Activation and decision circuits and their integration with crossbar arrays.
+- **Robust inference and on-chip adaptation:** Hardware-conscious training, calibration, and warm-start approaches for device and circuit variation. [Public HCST code](https://github.com/Scophield/HCST)
+
+**Memory circuits and architectures**
+- **ReRAM compute-in-memory:** Array structure, wire resistance, and circuit-level compensation.
+- **SRAM compute-in-memory:** Standard 6T SRAM for binary neural networks, with a focus on reliable parallel reads.
+- **MRAM compute-in-memory:** Robust sensing and low-energy memory-based logic.
+
+**Neuromorphic computing**
+- **Event-camera SNNs:** Event-driven perception and robustness to missing events. [Public experiments](https://github.com/Scophield/event-camera-snn)
+- **Connectome-based SNNs:** Closed-loop robustness and how connectivity changes affect behavior. [Public project](https://github.com/Scophield/drosophila-fault-injection)
+
+**Simulation and research surveys**
+- **FANNS:** Circuit-to-network simulation and reproducible comparisons for fully analog neural networks.
+- **Analog–digital interfaces:** A separate survey of where analog neural accelerators return to the digital domain.
+- **Neuromorphic benchmarking:** Evaluation methods and comparisons across neuromorphic and conventional platforms.
 
 # 📝 Publications
 
