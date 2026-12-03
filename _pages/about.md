@@ -24,11 +24,12 @@ Selected public work: [JJAP 2024](https://doi.org/10.35848/1347-4065/ad1895) · 
 
 # Research Vision
 
-I want to build energy-efficient AI hardware that keeps signals in the analog domain where it makes sense, avoids unnecessary conversions, and adapts to the real behavior of devices and circuits.
+**More Intelligence. Less Energy.**
+
+My goal is to make increasingly capable AI possible with less energy.
 
 <figure>
-  <img src="{{ '/images/research-vision.svg' | relative_url }}" alt="Conceptual flow from memory through analog computation to a decision, with a feedback path for hardware adaptation." width="900" height="390" style="max-width:100%;height:auto">
-  <figcaption>A conceptual research vision, not a circuit implementation.</figcaption>
+  <img src="{{ '/images/research-vision-energy.png' | relative_url }}" alt="Concept illustration of a finite energy source feeding an expanding network." width="1536" height="1024" style="max-width:100%;height:auto">
 </figure>
 
 # Current Research
