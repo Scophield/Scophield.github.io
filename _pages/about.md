@@ -22,6 +22,15 @@ My research focuses on **fully analog neural networks and ReRAM inference**. I s
 
 Selected public work: [JJAP 2024](https://doi.org/10.35848/1347-4065/ad1895) · [SSDM 2023](https://doi.org/10.7567/SSDM.2023.J-5-03) · [HCST code](https://github.com/Scophield/HCST)
 
+# Research Vision
+
+I want to build energy-efficient AI hardware that keeps signals in the analog domain where it makes sense, avoids unnecessary conversions, and adapts to the real behavior of devices and circuits.
+
+<figure>
+  <img src="{{ '/images/research-vision.svg' | relative_url }}" alt="Conceptual flow from memory through analog computation to a decision, with a feedback path for hardware adaptation." width="900" height="390" style="max-width:100%;height:auto">
+  <figcaption>A conceptual research vision, not a circuit implementation.</figcaption>
+</figure>
+
 # Current Research
 
 - **Fully analog neural networks:** ReRAM accelerators, analog neuron circuits, and signal flow across layers.
