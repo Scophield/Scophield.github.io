@@ -1,0 +1,23 @@
+{% assign paper = include.paper %}
+{% assign doi = 'https://doi.org/' | append: paper.doi %}
+{% assign image = '/images/publications/' | append: paper.figure | relative_url %}
+<article id="{{ paper.id }}" class="paper" aria-labelledby="{{ paper.id }}-title">
+  <div>
+    <p class="venue"><strong>{{ paper.venue }}</strong> &middot; {{ paper.type }}</p>
+    <h3 id="{{ paper.id }}-title"><a href="{{ paper.url | default: doi }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a></h3>
+    <p class="byline">{{ paper.authors | escape | replace: 'Shuchao Gao', '<strong>Shuchao Gao</strong>' }}<br>
+      <cite>{{ paper.citation | escape }}</cite></p>
+    {% if paper.summary %}<p>{{ paper.summary | escape }}</p>{% endif %}
+    <div class="links">
+      <a href="{{ doi }}" aria-label="{{ paper.venue }} paper (DOI)" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
+      {% if paper.manuscript %}<a href="{{ paper.manuscript }}" target="_blank" rel="noopener">arXiv version <span aria-hidden="true">↗</span></a>{% endif %}
+      {% if paper.code %}<a href="{{ paper.code }}" target="_blank" rel="noopener">{{ paper.code_label }} <span aria-hidden="true">↗</span></a>{% endif %}
+    </div>
+  </div>
+  <figure>
+    <a href="{{ image }}" target="_blank" rel="noopener" aria-label="Enlarge {{ paper.venue }} figure: {{ paper.alt | escape }}">
+      <img src="{{ image }}" alt="{{ paper.alt | escape }}" width="{{ paper.width }}" height="{{ paper.height }}" loading="lazy">
+    </a>
+    {% if paper.credit %}<figcaption>{{ paper.credit }}</figcaption>{% endif %}
+  </figure>
+</article>
